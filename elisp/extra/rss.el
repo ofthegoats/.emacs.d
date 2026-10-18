@@ -12,6 +12,4 @@
 		       ("https://kevquirk.com/feed"  blog)
 		       ("https://blog.plover.com/index.rss" blog)
 		       ("https://xkcd.com/rss.xml" webcomic)
-		       ("https://xkcd.com/rss.xml" webcomic)
-		       ("https://www.youtube.com/feeds/videos.xml?channel_id=UC6_J0wZdqcoRVs0Mck922SQ" youtube video)))
-  )
+		       ("https://xkcd.com/rss.xml" webcomic))))

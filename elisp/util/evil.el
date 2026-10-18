@@ -9,7 +9,11 @@
 (use-package evil-collection
   :after evil
   :ensure t
-  :config (evil-collection-init))
+  :config
+  (setq evil-collection-binding-overrides
+	'((repl-submit :state insert)
+	  (repl-newline :state normal)))
+  (evil-collection-init))
 
 (use-package evil-surround
   :after evil
